@@ -28,15 +28,12 @@ utilizados em pipelines de dados em produção.
 ---
 
 ## Estrutura
-pyspark-hubspot/
 
-notebooks/
-
-pyspark_learn.py   # notebook exportado do Databricks
-
-.gitignore
-
-README.md
+    Learn-PySpark/
+    ├── notebooks/
+    │   └── pyspark_learn.py
+    ├── .gitignore
+    └── README.md
 
 ---
 
